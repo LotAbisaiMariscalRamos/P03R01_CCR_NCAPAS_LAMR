@@ -1,0 +1,16 @@
+/*
+P03R01_CCR_NCAPAS_LAMR
+AUTO: LAMR
+FECHA: 20261130
+*/
+--CREACCIÓN DE LA BD GenDicCCR
+IF NOT EXISTS (SELECT NAME FROM master.dbo.sysdatabases WHERE NAME = N'GenDicCCR')
+BEGIN
+	CREATE DATABASE GenDicCCR;
+	PRINT 'BD GenDicCCR creada.';
+END
+ELSE
+	BEGIN
+		PRINT 'La base de datos GenDicCCR ya existe.';
+	END
+GO
